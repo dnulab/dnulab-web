@@ -40,22 +40,25 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Hemanth Kapa",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Unsupervised Identification of Membrane Subcompartments in Cryo-Electron Tomography",
         documents: {
+          paper: "/student-reports/fall2026/kapa.pdf",
         },
       },
       {
         name: "John Lee",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Generalization of Algorithmic Tasks in Micro-LLMs",
         documents: {
+          paper: "/student-reports/fall2026/lee.pdf",
         },
       },
       {
         name: "Mason Macek",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Predicting NBA Game Outcomes: Neural networks, dynamic Elo ratings and ensemble learning",
         documents: {
+          poster: "/student-reports/fall2026/macek-poster.png",
         },
       },
       {
@@ -75,8 +78,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Phu Nguyen",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Conditional Instruction Following in Small Decoder-Only Transformers: Mechanistic Reuse and Compositional Generalization",
         documents: {
+          paper: "/student-reports/fall2026/phu-nguyen.pdf",
         },
       },
       {
