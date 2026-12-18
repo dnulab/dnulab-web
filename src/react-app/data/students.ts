@@ -2,6 +2,121 @@ import { type StudentTerm } from "../types";
 
 export const studentTerms: StudentTerm[] = [
   {
+    term: "Fall 2026",
+    theme: "Remembering and forgetting in micro-LLMs",
+    students: [
+      {
+        name: "Pranav Azad",
+        graduationYear: "'27",
+        projectTitle:
+          "Mimicking Human Solving Techniques for the Rubik's Cube",
+        documents: {
+          paper: "https://arxiv.org/abs/2612.06477",
+        },
+        advisors: ["Eren Bilen"],
+      },
+      {
+        name: "Jane Dalessio",
+        graduationYear: "'27",
+        projectTitle: "Removing Learned Bias from a Micro-LLM: Data Editing, Fine Tuning, and Activation Steering Compared",
+        documents: {
+          paper: "/student-reports/fall2026/dalessio.pdf",
+        },
+      },
+      {
+        name: "Adacus Greene",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Khang Ho",
+        graduationYear: "'28",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Hemanth Kapa",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "John Lee",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Mason Macek",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Rayyan Madraswala",
+        graduationYear: "'29",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Harrison Nguyen",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Phu Nguyen",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Nhat (Kevin) Nguyen",
+        graduationYear: "'30",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Son Nguyen",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Aaron Shin",
+        graduationYear: "'27",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Sofia Taroncher",
+        graduationYear: "'28",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+      {
+        name: "Latherine Vo",
+        graduationYear: "'28",
+        projectTitle: "TBA",
+        documents: {
+        },
+      },
+    ],
+  },
+  {
     term: "Summer 2026",
     theme: "Generalization in micro-LLMs",
     students: [
@@ -52,9 +167,9 @@ export const studentTerms: StudentTerm[] = [
         },
       },
       // {
-        //   name: "Sian Phillips",
-        //   graduationYear: "'27",
-        //   projectTitle: "Memorization in small transformers",
+      //   name: "Sian Phillips",
+      //   graduationYear: "'27",
+      //   projectTitle: "Memorization in small transformers",
       //   advisors: ["John MacCormick"],
       // },
       {
@@ -64,6 +179,7 @@ export const studentTerms: StudentTerm[] = [
         advisors: ["John MacCormick"],
         documents: {
           report: "/student-reports/summer2026/shin.pdf",
+          poster: "/student-reports/summer2026/shin-poster.pdf",
         },
       },
       {
