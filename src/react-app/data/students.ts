@@ -50,7 +50,6 @@ export const studentTerms: StudentTerm[] = [
         graduationYear: "'27",
         projectTitle: "Generalization of Algorithmic Tasks in Micro-LLMs",
         documents: {
-          paper: "/student-reports/fall2026/lee.pdf",
         },
       },
       {
@@ -64,8 +63,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Rayyan Madraswala",
         graduationYear: "'29",
-        projectTitle: "TBA",
+        projectTitle: "Can a Tool Lock Protect a Minecraft Agent from a Sign-Based Prompt Injection?",
         documents: {
+          paper: "/student-reports/fall2026/madraswala.pdf",
         },
       },
       {
