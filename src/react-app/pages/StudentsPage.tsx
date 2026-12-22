@@ -37,6 +37,12 @@ export function StudentsPage() {
 											<em>Topic: </em> {student.projectTitle}
 											<StudentDocuments documents={student.documents} />
 										</p>
+										{student.secondaryProjectTitle ? (
+											<p className="student-project">
+												<em>Secondary Topic: </em> {student.secondaryProjectTitle}
+												<StudentDocuments documents={student.secondaryDocuments} />
+											</p>
+										) : null}
 									</li>
 								))}
 							</ul>

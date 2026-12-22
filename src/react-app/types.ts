@@ -1,6 +1,6 @@
 import { type ReactNode } from "react";
 
-export type StudentDocumentType = "report" | "poster" | "slides" | "paper";
+export type StudentDocumentType = "report" | "poster" | "slides" | "paper" | "blog post";
 
 export type StudentDocuments = Partial<Record<StudentDocumentType, string>>;
 
@@ -8,8 +8,10 @@ export type StudentEntry = {
 	name: string;
 	graduationYear: string;
 	projectTitle: string;
+	secondaryProjectTitle?: string;
 	advisors?: string[];
 	documents?: StudentDocuments;
+	secondaryDocuments?: StudentDocuments;
 };
 
 export type StudentTerm = {

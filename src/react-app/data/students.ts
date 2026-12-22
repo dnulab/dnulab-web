@@ -20,7 +20,7 @@ export const studentTerms: StudentTerm[] = [
         graduationYear: "'27",
         projectTitle: "Removing Learned Bias from a Micro-LLM: Data Editing, Fine Tuning, and Activation Steering Compared",
         documents: {
-          paper: "/student-reports/fall2026/dalessio.pdf",
+          report: "/student-reports/fall2026/dalessio.pdf",
         },
       },
       {
@@ -42,14 +42,19 @@ export const studentTerms: StudentTerm[] = [
         graduationYear: "'27",
         projectTitle: "Unsupervised Identification of Membrane Subcompartments in Cryo-Electron Tomography",
         documents: {
-          paper: "/student-reports/fall2026/kapa.pdf",
+          report: "/student-reports/fall2026/kapa.pdf",
+        },
+        secondaryProjectTitle: "Muggulu",
+        secondaryDocuments: {
+          "blog post": "https://hemanthkapa.github.io/writings/muggulu.html",
         },
       },
       {
         name: "John Lee",
         graduationYear: "'27",
-        projectTitle: "Generalization of Algorithmic Tasks in Micro-LLMs",
+        projectTitle: "Generalization of Algorithmic Tasks in Micro-LLMs. (Preliminary report for departmental honors.)",
         documents: {
+          report: "/student-reports/fall2026/lee.pdf",
         },
       },
       {
@@ -65,7 +70,7 @@ export const studentTerms: StudentTerm[] = [
         graduationYear: "'29",
         projectTitle: "Can a Tool Lock Protect a Minecraft Agent from a Sign-Based Prompt Injection?",
         documents: {
-          paper: "/student-reports/fall2026/madraswala.pdf",
+          report: "/student-reports/fall2026/madraswala.pdf",
         },
       },
       {
@@ -78,9 +83,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Phu Nguyen",
         graduationYear: "'27",
-        projectTitle: "Conditional Instruction Following in Small Decoder-Only Transformers: Mechanistic Reuse and Compositional Generalization",
+        projectTitle: "Conditional Instruction Following in Small Decoder-Only Transformers: Mechanistic Reuse and Compositional Generalization. (Preliminary report for departmental honors.)",
         documents: {
-          paper: "/student-reports/fall2026/phu-nguyen.pdf",
+          report: "/student-reports/fall2026/phu-nguyen.pdf",
         },
       },
       {
@@ -88,15 +93,16 @@ export const studentTerms: StudentTerm[] = [
         graduationYear: "'30",
         projectTitle: "A Hippocampus Inside the Model: Keeping Old Memories with Sleep",
         documents: {
-          paper: "/student-reports/fall2026/kevin-nguyen.pdf",
+          report: "/student-reports/fall2026/kevin-nguyen.pdf",
           poster: "/student-reports/fall2026/kevin-nguyen-poster.pptx",
         },
       },
       {
         name: "Son Nguyen",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Expert Concepts or Generated Concepts?: Reproducing Post-hoc and Label-free Concept Bottleneck Models on CUB and Comparing Their Concept Sets on a Shared Backbone. (Preliminary report for departmental honors.)",
         documents: {
+          report: "/student-reports/fall2026/son-nguyen.pdf",
         },
       },
       {
@@ -104,7 +110,7 @@ export const studentTerms: StudentTerm[] = [
         graduationYear: "'27",
         projectTitle: "How One AdamW Second Moment Shapes Attention Scaling Across Input Lengths",
         documents: {
-          paper: "/student-reports/fall2026/shin.pdf",
+          report: "/student-reports/fall2026/shin.pdf",
         },
       },
       {
