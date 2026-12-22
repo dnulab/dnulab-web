@@ -86,8 +86,10 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Nhat (Kevin) Nguyen",
         graduationYear: "'30",
-        projectTitle: "TBA",
+        projectTitle: "A Hippocampus Inside the Model: Keeping Old Memories with Sleep",
         documents: {
+          paper: "/student-reports/fall2026/kevin-nguyen.pdf",
+          poster: "/student-reports/fall2026/kevin-nguyen-poster.pptx",
         },
       },
       {
@@ -100,8 +102,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Aaron Shin",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "How One AdamW Second Moment Shapes Attention Scaling Across Input Lengths",
         documents: {
+          paper: "/student-reports/fall2026/shin.pdf",
         },
       },
       {
