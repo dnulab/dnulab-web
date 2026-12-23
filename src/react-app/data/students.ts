@@ -79,8 +79,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Harrison Nguyen",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Capacity of Tiny Transformers for Random Phone Numbers: Width, Training Length and Weight Decay",
         documents: {
+          report: "/student-reports/fall2026/harrison-nguyen.pdf",
         },
       },
       {
@@ -119,8 +120,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Sofia Taroncher",
         graduationYear: "'28",
-        projectTitle: "TBA",
+        projectTitle: "Remembering and Forgetting Real-Valued Chemical Data: A Study of Molecular Weight Recall in Neural Networks",
         documents: {
+          report: "/student-reports/fall2026/taroncher.pdf",
         },
       },
       {
