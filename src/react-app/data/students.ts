@@ -36,8 +36,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Khang Ho",
         graduationYear: "'28",
-        projectTitle: "TBA",
+        projectTitle: "Prompt Layout and Token Position Sensitivity in a Small Transformer",
         documents: {
+          report: "/student-reports/fall2026/ho.pdf",
         },
       },
       {
