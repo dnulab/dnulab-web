@@ -47,7 +47,8 @@ export function StudentsPage() {
 								))}
 							</ul>
 						</article>
-						{index === 0 && studentTerms.length > 1 ? (
+						{/* Add an interlude after the second-to-last term (i.e. before the last term), if there are at least two terms. */}
+						{index === studentTerms.length-2 && studentTerms.length > 1 ? (
 							<aside className="term-interlude" aria-label="Students page interlude">
 								{studentsInterludeText}
 							</aside>

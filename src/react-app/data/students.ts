@@ -21,13 +21,16 @@ export const studentTerms: StudentTerm[] = [
         projectTitle: "Removing Learned Bias from a Micro-LLM: Data Editing, Fine Tuning, and Activation Steering Compared",
         documents: {
           report: "/student-reports/fall2026/dalessio.pdf",
+          poster: "/student-reports/fall2026/dalessio-poster.pptx",
         },
       },
       {
         name: "Adacus Greene",
         graduationYear: "'27",
-        projectTitle: "TBA",
+        projectTitle: "Storage Capacity of Micro-LLMs: How much can it learn?",
         documents: {
+          repo: "https://github.com/AdacusG/Storage-Capacity-of-Micro-LLMs",
+          poster: "/student-reports/fall2026/greene-poster.pptx",
         },
       },
       {
@@ -123,8 +126,9 @@ export const studentTerms: StudentTerm[] = [
       {
         name: "Latherine Vo",
         graduationYear: "'28",
-        projectTitle: "TBA",
+        projectTitle: "How a Small Local Language Model Uses Retrieved Passages: A Case Study in Wastewater Aeration",
         documents: {
+          report: "/student-reports/fall2026/vo.pdf",
         },
       },
     ],

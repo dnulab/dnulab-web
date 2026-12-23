@@ -1,6 +1,6 @@
 import { type StudentDocumentType, type StudentDocuments as StudentDocumentsMap } from "../types";
 
-const studentDocumentOrder: StudentDocumentType[] = ["report", "poster", "slides", "paper", "blog post"];
+const studentDocumentOrder: StudentDocumentType[] = ["report", "poster", "slides", "paper", "blog post", "repo"];
 
 export function StudentDocuments({
 	documents,
